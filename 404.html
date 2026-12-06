@@ -1,24 +1,45 @@
 <!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // GitHub Pages serves only this root 404.html. Deep links into an app are sent to
+      // its index.html as ?redirect=<path>, and the app restores the real URL.
+      (function () {
+        var apps = ['recipemark', 'days-abroad'];
+        var parts = location.pathname.split('/');
+        if (apps.indexOf(parts[1]) === -1) {
+          return;
+        }
+        var rest = '/' + parts.slice(2).join('/') + location.search + location.hash;
+        location.replace('/' + parts[1] + '/?redirect=' + encodeURIComponent(rest));
+      })();
+    </script>
+    <style>
+      body {
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        margin: 0;
+        background: #f9f7f4;
+        color: #1f1d1b;
+        font-family: Inter, system-ui, Helvetica, Arial, sans-serif;
+        text-align: center;
+      }
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Days Abroad</title>
-
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="/assets/index-zjyVcbQk.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/jsx-runtime-Eg5_mH9P.js">
-  <link rel="modulepreload" crossorigin href="/assets/Router-BatpvXcV.js">
-  <link rel="stylesheet" crossorigin href="/assets/Router-Di6iKfTy.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-BO09agIL.css">
-</head>
-
-<body>
-  <div id="app"></div>
-</body>
-
+      a {
+        color: #e0703a;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1>Page not found</h1>
+      <p><a href="/">Back to the apps</a></p>
+    </div>
+  </body>
 </html>
