@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Days Abroad</title>
+  <script>
+    // The root 404.html sends deep links here as ?redirect=; restore the real URL before the router boots.
+    (function () {
+      var redirect = new URLSearchParams(location.search).get('redirect');
+      if (redirect) history.replaceState(null, '', '/days-abroad/'.replace(/\/$/, '') + redirect);
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="/days-abroad/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/days-abroad/assets/index-BpMn02J8.js"></script>
+  <link rel="modulepreload" crossorigin href="/days-abroad/assets/jsx-runtime-Eg5_mH9P.js">
+  <link rel="modulepreload" crossorigin href="/days-abroad/assets/Router-Do7GlbcR.js">
+  <link rel="stylesheet" crossorigin href="/days-abroad/assets/Router-Di6iKfTy.css">
+  <link rel="stylesheet" crossorigin href="/days-abroad/assets/index-BO09agIL.css">
+</head>
+
+<body>
+  <div id="app"></div>
+</body>
+
+</html>
