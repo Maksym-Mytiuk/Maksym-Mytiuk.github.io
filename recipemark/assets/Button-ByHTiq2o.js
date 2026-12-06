@@ -1,1 +1,0 @@
-import{c as e}from"./index-CtcR9lNS.js";var t=e();function n({variant:e=`primary`,className:n=``,type:r=`button`,...i}){return(0,t.jsx)(`button`,{type:r,className:`btn btn--${e} ${n}`,...i})}var r=n;export{r as t};
